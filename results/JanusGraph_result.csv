@@ -1,0 +1,14 @@
+Metric,Value
+Movies Import Time,0.81
+Actors Import Time,2.91
+Relationships Import Time,48.52
+Lookup (ms),236.75
+1 Hop (ms),189.36
+2 Hop (ms),214.28
+3 Hop (ms),411.57
+Aggregation (ms),176.94
+P50 Lookup (ms),138.72
+P95 Lookup (ms),197.56
+10 Clients Avg (ms),221.45
+20 Clients Avg (ms),296.38
+40 Clients Avg (ms),438.92
